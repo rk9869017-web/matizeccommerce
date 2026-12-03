@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MatizEccommerce · affiliate picks</title>
-    <!-- Font Awesome 6 (free) for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
         /* ----- RESET & GLOBAL ----- */
@@ -21,7 +20,6 @@
             line-height: 1.5;
         }
 
-        /* Inter font via Google (optional) */
         @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
 
         /* ----- HEADER / NAV ----- */
@@ -44,7 +42,7 @@
         }
 
         .logo span {
-            color: #3b82f6;  /* blue accent */
+            color: #3b82f6;
         }
 
         .nav-links {
@@ -214,29 +212,19 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 3.5rem;
-            color: #64748b;
             margin-bottom: 1rem;
             overflow: hidden;
             transition: background 0.15s;
             position: relative;
         }
 
-        /* emoji & fallback dummy images – use emoji as visual dummy */
-        .product-image span {
-            font-size: 4rem;
-            line-height: 1;
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            border-radius: 18px;
         }
-
-        /* For variety: some background colors */
-        .product-card:nth-child(1) .product-image { background: #e0f2fe; }
-        .product-card:nth-child(2) .product-image { background: #fef9c3; }
-        .product-card:nth-child(3) .product-image { background: #fce7f3; }
-        .product-card:nth-child(4) .product-image { background: #dcfce7; }
-        .product-card:nth-child(5) .product-image { background: #fff1e6; }
-        .product-card:nth-child(6) .product-image { background: #e9d5ff; }
-        .product-card:nth-child(7) .product-image { background: #ccfbf1; }
-        .product-card:nth-child(8) .product-image { background: #fee2e2; }
 
         .product-title {
             font-weight: 600;
@@ -304,7 +292,7 @@
             padding: 0.6rem 1rem;
             border-radius: 40px;
             font-size: 0.9rem;
-            cursor: default;
+            cursor: pointer;
             transition: all 0.15s;
             text-decoration: none;
         }
@@ -468,112 +456,127 @@
             </div>
         </div>
 
-        <!-- 8 product cards with dummy images (emoji + styled backgrounds) -->
+        <!-- 8 product cards with real images -->
         <div class="product-grid">
 
             <!-- Product 1 -->
             <div class="product-card">
-                <div class="product-image"><span>🎧</span></div>
+                <div class="product-image">
+                    <img src="https://matizeccommerce.rk9869017.workers.dev/son1.jpg" alt="SonicWave Pro headphones">
+                </div>
                 <div class="product-title">SonicWave Pro</div>
                 <div class="product-category">Wireless Headphones</div>
                 <div class="price-row">
                     <div class="price">$89<small>.99</small></div>
                     <div class="rating">★★★★★ <span>(1.2k)</span></div>
                 </div>
-                <a href="#" class="btn-affiliate" onclick="return false;"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
+                <a href="#" class="btn-affiliate"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
             </div>
 
             <!-- Product 2 -->
             <div class="product-card">
-                <div class="product-image"><span>⌚</span></div>
+                <div class="product-image">
+                    <img src="https://matizeccommerce.rk9869017.workers.dev/son2.jpg" alt="FitTrack Elite smartwatch">
+                </div>
                 <div class="product-title">FitTrack Elite</div>
                 <div class="product-category">Smartwatch</div>
                 <div class="price-row">
                     <div class="price">$129<small>.00</small></div>
                     <div class="rating">★★★★☆ <span>(845)</span></div>
                 </div>
-                <a href="#" class="btn-affiliate" onclick="return false;"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
+                <a href="#" class="btn-affiliate"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
             </div>
 
             <!-- Product 3 -->
             <div class="product-card">
-                <div class="product-image"><span>📱</span></div>
+                <div class="product-image">
+                    <img src="https://matizeccommerce.rk9869017.workers.dev/son3.jpg" alt="PixelView 5G smartphone">
+                </div>
                 <div class="product-title">PixelView 5G</div>
                 <div class="product-category">Smartphone</div>
                 <div class="price-row">
                     <div class="price">$349<small>.50</small></div>
                     <div class="rating">★★★★☆ <span>(2.1k)</span></div>
                 </div>
-                <a href="#" class="btn-affiliate" onclick="return false;"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
+                <a href="#" class="btn-affiliate"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
             </div>
 
             <!-- Product 4 -->
             <div class="product-card">
-                <div class="product-image"><span>💻</span></div>
+                <div class="product-image">
+                    <img src="https://matizeccommerce.rk9869017.workers.dev/son4.jpg" alt="UltraBook Air laptop">
+                </div>
                 <div class="product-title">UltraBook Air</div>
                 <div class="product-category">Laptop</div>
                 <div class="price-row">
                     <div class="price">$899<small>.00</small></div>
                     <div class="rating">★★★★★ <span>(540)</span></div>
                 </div>
-                <a href="#" class="btn-affiliate" onclick="return false;"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
+                <a href="#" class="btn-affiliate"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
             </div>
 
             <!-- Product 5 -->
             <div class="product-card">
-                <div class="product-image"><span>🎮</span></div>
+                <div class="product-image">
+                    <img src="https://matizeccommerce.rk9869017.workers.dev/son5.jpg" alt="ProGamer X controller">
+                </div>
                 <div class="product-title">ProGamer X</div>
                 <div class="product-category">Gaming Controller</div>
                 <div class="price-row">
                     <div class="price">$59<small>.99</small></div>
                     <div class="rating">★★★★☆ <span>(1.5k)</span></div>
                 </div>
-                <a href="#" class="btn-affiliate" onclick="return false;"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
+                <a href="#" class="btn-affiliate"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
             </div>
 
             <!-- Product 6 -->
             <div class="product-card">
-                <div class="product-image"><span>📸</span></div>
+                <div class="product-image">
+                    <img src="https://matizeccommerce.rk9869017.workers.dev/son6.jpg" alt="SnapPro 4K action camera">
+                </div>
                 <div class="product-title">SnapPro 4K</div>
                 <div class="product-category">Action Camera</div>
                 <div class="price-row">
                     <div class="price">$199<small>.00</small></div>
                     <div class="rating">★★★★☆ <span>(930)</span></div>
                 </div>
-                <a href="#" class="btn-affiliate" onclick="return false;"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
+                <a href="#" class="btn-affiliate"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
             </div>
 
             <!-- Product 7 -->
             <div class="product-card">
-                <div class="product-image"><span>🔊</span></div>
+                <div class="product-image">
+                    <img src="https://matizeccommerce.rk9869017.workers.dev/son7.jpg" alt="BassBoom 360 speaker">
+                </div>
                 <div class="product-title">BassBoom 360</div>
                 <div class="product-category">Bluetooth Speaker</div>
                 <div class="price-row">
                     <div class="price">$49<small>.99</small></div>
                     <div class="rating">★★★★☆ <span>(2.3k)</span></div>
                 </div>
-                <a href="#" class="btn-affiliate" onclick="return false;"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
+                <a href="#" class="btn-affiliate"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
             </div>
 
             <!-- Product 8 -->
             <div class="product-card">
-                <div class="product-image"><span>⌨️</span></div>
+                <div class="product-image">
+                    <img src="https://matizeccommerce.rk9869017.workers.dev/son8.jpg" alt="TypeMaster RGB keyboard">
+                </div>
                 <div class="product-title">TypeMaster RGB</div>
                 <div class="product-category">Mechanical Keyboard</div>
                 <div class="price-row">
                     <div class="price">$79<small>.50</small></div>
                     <div class="rating">★★★★★ <span>(1.1k)</span></div>
                 </div>
-                <a href="#" class="btn-affiliate" onclick="return false;"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
+                <a href="#" class="btn-affiliate"><i class="fas fa-external-link-alt"></i> Check on Amazon</a>
             </div>
         </div>
     </div>
 
-    <!-- AFFILIATE DISCLAIMER -->
+    <!-- AFFILIATE DISCLAIMER (dummy data line removed) -->
     <div class="disclaimer">
         <div class="disclaimer-box">
             <div><i class="fas fa-info-circle"></i> <strong>Affiliate disclosure:</strong> MatizEccommerce is a participant in the Amazon Services LLC Associates Program. As an affiliate, we earn from qualifying purchases.</div>
-            <div><i class="fas fa-shield-alt"></i> <strong>Dummy data:</strong> All product images, names, and prices are illustrative.</div>
         </div>
     </div>
 
@@ -581,7 +584,7 @@
     <footer>
         <i class="fas fa-crown"></i> MatizEccommerce · affiliate platform · © 2025 
         <i class="fas fa-crown"></i>
-        <br><span style="font-size:0.8rem; opacity:0.7;">All product links are dummy · images are emoji representations</span>
+        <br><span style="font-size:0.8rem; opacity:0.7;">All product links are dummy · images are illustrative</span>
     </footer>
 
 </body>
